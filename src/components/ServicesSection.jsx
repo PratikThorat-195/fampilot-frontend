@@ -61,29 +61,32 @@ function ServicesSection() {
                 {/* Section Heading */}
                 <div className="mb-14 flex w-full flex-col items-center text-center">
 
+                    {/* Section Label */}
                     <span className="
                         inline-block rounded-full
-                        bg-[#E9EAFE] px-4 py-2
+                        bg-[#E5F5FF] px-4 py-2
                         text-xs font-semibold
-                        tracking-[0.15em] text-[#7025C7]
+                        tracking-[0.15em] text-[#1768F5]
                     ">
                         OUR SERVICES
                     </span>
 
+                    {/* Main Heading */}
                     <h2 className="
                         mt-5 text-3xl font-bold
-                        tracking-tight text-center text-[#292631]
+                        tracking-tight text-center text-[#07152F]
                         sm:text-4xl lg:text-5xl
                     ">
                         Everything Your Family Needs
-                        <span className="block text-[#7025C7]">
+                        <span className="block text-[#1768F5]">
                             Under One Roof.
                         </span>
                     </h2>
 
+                    {/* Section Description */}
                     <p className="
                         mx-auto mt-5 max-w-2xl
-                        text-sm text-center leading-7 text-[#85818D]
+                        text-sm text-center leading-7 text-[#64748B]
                         sm:text-base
                     ">
                         From everyday household responsibilities to
@@ -95,7 +98,7 @@ function ServicesSection() {
                     {/* Heading Divider */}
                     <div className="
                         mx-auto mt-7 h-1 w-16
-                        rounded-full bg-[#6654A5]
+                        rounded-full bg-[#42C5FF]
                     "/>
 
                 </div>
@@ -114,16 +117,16 @@ function ServicesSection() {
                                 group relative
                                 min-h-[230px]
                                 rounded-2xl
-                                border border-[#E9E7EF]
+                                border border-[#DCEBFA]
                                 bg-white p-7
 
-                                shadow-[0_4px_15px_-12px_rgba(48,35,68,0.12)]
+                                shadow-[0_4px_15px_-12px_rgba(7,21,47,0.15)]
 
                                 transition-all duration-300 ease-out
 
                                 hover:-translate-y-2
-                                hover:border-[#D5CBE6]
-                                hover:shadow-[0_18px_35px_-15px_rgba(48,35,68,0.22)]
+                                hover:border-[#42C5FF]
+                                hover:shadow-[0_18px_35px_-15px_rgba(18,51,107,0.25)]
                             "
                         >
 
@@ -133,14 +136,14 @@ function ServicesSection() {
                                 items-center justify-center
                                 rounded-full
                                 bg-gradient-to-br
-                                from-[#7025C7] to-[#4F0D91]
+                                from-[#1768F5] to-[#12336B]
                                 text-2xl font-semibold text-white
 
-                                shadow-[0_8px_18px_-5px_rgba(102,84,165,0.55)]
+                                shadow-[0_8px_18px_-5px_rgba(23,104,245,0.40)]
 
                                 transition-all duration-300
                                 group-hover:scale-110
-                                group-hover:shadow-[0_10px_25px_-4px_rgba(102,84,165,0.65)]
+                                group-hover:shadow-[0_10px_25px_-4px_rgba(66,197,255,0.50)]
                             ">
                                 {service.icon}
                             </div>
@@ -148,16 +151,17 @@ function ServicesSection() {
                             {/* Card Content */}
                             <h3 className="
                                 mt-6 text-lg font-semibold
-                                tracking-tight text-[#292631]
+                                tracking-tight text-[#07152F]
                                 transition-colors duration-300
-                                group-hover:text-[#7025C7]
+                                group-hover:text-[#1768F5]
                             ">
                                 {service.title}
                             </h3>
 
+                            {/* Card Description */}
                             <p className="
                                 mt-3 text-sm leading-6
-                                text-[#85818D]
+                                text-[#64748B]
                             ">
                                 {service.description}
                             </p>
@@ -166,7 +170,7 @@ function ServicesSection() {
                             <span className="
                                 absolute right-6 top-7
                                 text-xs font-semibold
-                                tracking-widest text-[#D0CCD8]
+                                tracking-widest text-[#B8C9DC]
                             ">
                                 0{index + 1}
                             </span>
